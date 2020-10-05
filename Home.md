@@ -13,6 +13,7 @@
 #### Comunicación bidireccional
 
 - ¿es preferible tener algún tipo de id (e.g. UUID) o usamos solo el nombre? --> Identificar la estrategia más apropiada
+- Ver qué tal encaja con [epJSON](https://github.com/mbadams5/epJSON-overview) y con [Honeybee Model](https://www.ladybug.tools/honeybee-core/docs/honeybee.model.html).
 
 #### Cálculo 52016-1
 
